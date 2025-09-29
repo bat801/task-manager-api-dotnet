@@ -65,6 +65,10 @@ Migrations create and update DB schema.
 
 PostgreSQL stores tasks; Docker makes DB reproducible.
 
+![Swagger UI Screenshot](screenshot.png)
+
+![Swagger UI Screenshot2](screenshot2.png)
+
 ## Notes for reviewers
 
 Default DB connection: appsettings.json (Host=localhost; Database=taskdb; Username=postgres; Password=postgres) — for local dev only.
